@@ -11,7 +11,7 @@ from google.auth.transport.requests import Request
 # ============================================
 # Configuration
 # ============================================
-PROJECT_ID = os.getenv("PROJECT_ID", "nuk-datatech-poc")
+PROJECT_ID = os.getenv("PROJECT_ID", "your-gcp-project-name")
 LOCATION = os.getenv("LOCATION", "us-central1")
 REGION = os.getenv("REGION", "us-central1")
 MCP_SERVER_URL = os.getenv("MCP_SERVER_URL", "https://your-mcp-server-url.run.app")
